@@ -152,7 +152,7 @@ Wenhao Li, <u><b>Xueying Jiang</b></u>, Gongjie Zhang, Xiaoqin Zhang, Ling Shao,
 
 <a href="https://arxiv.org/abs/2411.13927">paper</a> 
 / <a href="https://raw.githubusercontent.com/jiang-xueying/jiang-xueying.github.io/main/bibtex/jiang2024multimodal.html">bibtex</a>
-/ <a href="https://jiang-xueying.github.io/projects/jiang2024multimodal/index">project page</a>
+/ <a href="https://jiang-xueying.github.io/projects/jiang2026multimodal/index">project page</a>
 
 </div>
 </div>
